@@ -1,12 +1,13 @@
 
-import './App.css'
-
+import Router from "./app/Router/Router"
+import Header from "./app/Layouts/Header/Header"
 function App() {
 
 
   return (
     <>
-     <h1>Hello project</h1>
+    <Header />
+     <Router />
     </>
   )
 }
