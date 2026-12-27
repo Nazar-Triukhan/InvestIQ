@@ -1,0 +1,318 @@
+.expenses {
+  width: 1060px;
+  height: 579px;
+  border-radius: 0 30px 30px 30px;
+  background: #fff;
+  box-shadow: 0 10px 60px 0 rgba(170, 178, 197, 0.2);
+  padding: 30px 20px 60px 20px;
+}
+
+.dataExpenses {
+  display: flex;
+  align-items: center;
+}
+
+.calendaryText {
+  color: #52555f;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  line-height: 1;
+  margin-left: 10px;
+}
+
+.form {
+  display: flex;
+  margin: 0 25px;
+}
+
+.subtextInput {
+  width: 290px;
+  border: 2px solid #f5f6fb;
+  border-radius: 20px 0 0 0;
+  padding: 10px 10px 10px 20px;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: outline-color 300ms;
+
+  &:focus {
+    outline-color: #52555f;
+  }
+}
+
+.select {
+  width: 188px;
+  border: none;
+  outline: none;
+  font-size: 12px;
+}
+
+.select :global(.category__control),
+.select :global(.category__control:hover),
+.select :global(.category__control--is-focused) {
+  border: 2px solid #f5f6fb;
+  border-left: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.select :global(.category__option) {
+  color: #c7ccdc;
+  background: #fff;
+}
+
+.select :global(.category__option--is-focused) {
+  color: #c7ccdc;
+  background: #f5f6fb;
+}
+
+.select :global(.category__option--is-selected) {
+  color: #52555f;
+  background: #f5f6fb;
+}
+
+.sumInput {
+  width: 126px;
+  border: 2px solid #f5f6fb;
+  border-left: none;
+  border-radius: 0 20px 20px 0;
+
+  background: url("../../../../assets/calculator.svg") no-repeat right 20px center;
+  text-align: end;
+  padding: 10px 50px 10px 10px;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: outline-color 300ms;
+
+  &:focus {
+    outline-color: #52555f;
+  }
+}
+
+.select :global(.category__control) {
+  min-height: 43px;
+  height: 43px;
+}
+
+.BtnInput {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+  border-radius: 16px;
+  background: #ff751d;
+  border: none;
+  width: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  height: 43px;
+}
+
+.BtnClear {
+  color: #52555f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+  background-color: transparent;
+  border-radius: 16px;
+  border: 2px solid #f5f6fb;
+  width: 125px;
+  line-height: 1;
+  display: block;
+  margin-left: auto;
+  height: 43px;
+}
+
+/* 2 block */
+
+.box {
+  display: flex;
+  gap: 30px;
+  margin-top: 59px;
+}
+.tableBox {
+  width: 760px;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+}
+
+.wrap {
+  height: 384px;
+  overflow-y: auto;
+}
+
+.wrap::-webkit-scrollbar {
+  width: 6px;
+  background: linear-gradient(#f5f6fb 40px, transparent 40px);
+}
+
+.wrap::-webkit-scrollbar-thumb {
+  background: #ff751d;
+  border-radius: 4px;
+}
+
+.wrap::-webkit-scrollbar-track {
+  margin-top: 40px;
+  background: #f5f6fb;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  height: 38px;
+  text-align: left;
+  border-bottom: 2px solid #f5f6fb;
+}
+
+.tableHeader {
+  width: 760px;
+  height: 38px;
+  background-color: #f5f6fb;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.tableHeader th {
+  color: #000;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+  text-transform: uppercase;
+  height: 40px;
+  background-color: #f5f6fb;
+
+  position: sticky;
+  top: 0;
+}
+
+.tableHeader th:nth-child(1) {
+  padding-left: 20px;
+  padding-right: 50px;
+  width: 150px;
+  border-radius: 20px 0 0 0;
+}
+.tableHeader th:nth-child(2) {
+  padding-right: 120px;
+  max-width: 100px;
+}
+.tableHeader th:nth-child(3) {
+  width: 150px;
+  text-align: center;
+}
+
+.tableHeader th:nth-child(4) {
+  max-width: 100px;
+  text-align: right;
+
+}
+
+.tableHeader th:nth-child(5) {
+  width: 100px;
+  border-radius: 0;
+}
+
+.tableBody tr {
+  height: 40px;
+}
+
+.tableBody tr td:nth-child(1) {
+  padding-left: 20px;
+  border-left: none;
+  box-shadow: inset 2px 0 0 #f5f6fb;
+}
+
+.tableBody tr td {
+  color: #52555f;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.48px;
+}
+
+.tableBody tr td:nth-child(3) {
+  width: 100px;
+  text-align: center;
+}
+.tableBody tr td:nth-child(4) {
+  font-weight: 700;
+  text-align: right;
+    font-variant-numeric: tabular-nums;
+  width: 100px;
+}
+.tableBody tr td:nth-child(5) {
+  box-shadow: inset -2px 0 0 #f5f6fb;
+}
+
+.deleteIcon {
+  margin: 0 auto;
+}
+
+/* 3 block  */
+
+.title {
+  width: 230px;
+  height: 38px;
+  border-radius: 20px 20px 0 0;
+  background-color: #f5f6fb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+  text-transform: uppercase;
+}
+
+.list li:last-child {
+  border-radius: 0 0 20px 0;
+}
+
+.item {
+  width: 230px;
+  height: 38px;
+  background-color: #f5f6fb;
+  margin-top: 2px;
+  padding: 5px 20px;
+  display: flex;
+}
+
+.item p {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #52555f;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+}
+
+.item p:nth-child(2) {
+  margin-left: auto;
+}
+
+/* ============== */
+
+.table td.incomeMany {
+  color: #407946;
+
+
+}
+.table td.expensesMany {
+  color: #e7192e;
+}
+
+.sign{
+  position: relative;
+  top: -1px;
+}

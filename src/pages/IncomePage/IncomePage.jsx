@@ -1,6 +1,7 @@
 
 
-import s from './IncomePage.module.css'
+import Transactions from '../../features/transactions/ui/Transactions/Transactions'
+// import s from './IncomePage.module.css'
 
 
 function IncomePage() {
@@ -9,10 +10,7 @@ function IncomePage() {
     return (
 
     <>
-    <div className={s.box}>
-    <button>додатт дохід</button>
-    <p>+1000</p>
-    </div>
+    <Transactions type="income" />
 
 
 
