@@ -1,14 +1,32 @@
 .wrapBox{
     display: flex;
     align-items: center;
-    margin-bottom: 10px;
+    /* margin-bottom: 10px; */
     
 }
+
+.wrapBoxOriginal{
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.wrapBoxOriginal .boxBalance {
+  grid-column: 2;
+}
+
+.wrapBoxOriginal .boxCross {
+  grid-column: 3;
+  justify-self: end;
+}
+
 
 .boxBalance{
     display: flex;
 align-items: center;
-margin-left: auto;
+justify-content: center;
+
 }
 
 .text {
@@ -61,16 +79,26 @@ line-height: 1;
 
 }
 
+.boxCross{
+    display: flex;
+    align-items: center;
+    
+    gap: 15px;
+
+}
+
 .link{
-   margin-left: auto;
+   /* margin-left: auto; */
    color: rgba(82, 85, 95, 0.70);
 font-size: 12px;
 font-weight: 400;
 letter-spacing: 0.48px;
 line-height: 1;
+display: flex;
+justify-content: end;
 
 }
 
 .img{
-    margin-left: 15px;
+
 }

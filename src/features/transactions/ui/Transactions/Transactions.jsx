@@ -2,42 +2,12 @@ import s from './Transactions.module.css'
 import Select from "react-select";
 import calendar from "../../../../assets/calendar.svg";
 import deleteBtn from '../../../../assets/delete.svg';
-
+import { categories } from '../../../../info/categoties';
 function Transactions({type}) {
 
     
     
- const categories = {
-  expense: [
-    { value: "transport", label: "Транспорт" },
-    { value: "products", label: "Продукти" },
-    { value: "health", label: "Здоров’я" },
-    { value: "alcohol", label: "Алкоголь" },
-    { value: "entertainment", label: "Розваги" },
-    { value: "household", label: "Все для дому" },
-    { value: "tehnic", label: "Техніка" },
-    { value: "utilities", label: "Комуналка, зв’язок" },
-    { value: "sport-hobby", label: "Спорт, хобі" },
-    { value: "education", label: "Навчання" },
-    { value: "other", label: "Інше" },
-  ],
-  income: [
-    { value: "salary", label: "Зарплата" },
-    { value: "advance", label: "Аванс" },
-    { value: "bonus", label: "Премія" },
-    { value: "freelance", label: "Фриланс" },
-    { value: "business", label: "Бізнес" },
-    { value: "investments", label: "Інвестиції" },
-    { value: "deposit", label: "Відсотки по депозиту" },
-    { value: "rent", label: "Оренда майна" },
-    { value: "sale", label: "Продаж речей" },
-    { value: "gift", label: "Подарунки" },
-    { value: "cashback", label: "Кешбек" },
-    { value: "scholarship", label: "Стипендія" },
-    { value: "debt-return", label: "Повернення боргу" },
-    { value: "other", label: "Інше" },
-  ],
-};
+
     return (
 
           <section className={s.expenses}>
