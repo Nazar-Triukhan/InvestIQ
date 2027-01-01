@@ -61,3 +61,7 @@ margin-right: 10px;
   background-color: transparent;
   border: none;
 }
+
+.headerNone{
+  display: none;
+}

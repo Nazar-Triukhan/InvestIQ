@@ -1,0 +1,144 @@
+.register {
+  padding-top: 117px;
+}
+
+.registerContainer {
+  width: 100%;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 119px;
+  max-height: 100%;
+}
+
+.titleBox{
+    position: relative;
+}
+
+.title {
+  color: #000;
+  font-size: 102px;
+  font-weight: 900;
+  
+
+}
+
+.subtitle {
+  color: #52555f;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2.88px;
+  text-transform: uppercase;
+}
+
+.registerBox {
+  width: 436px;
+  height: 535px;
+
+  padding: 50px 85px;
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 10px 60px 0 rgba(170, 178, 197, 0.2);
+}
+
+.textRegister {
+  color: #52555f;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.48px;
+  width: 265px;
+  height: 28px;
+  margin-bottom: 20px;
+}
+
+.btnGoogle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 26px;
+  background: #f6f7fb;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.28px;
+  padding: 10px 19px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  filter: drop-shadow(1px 2px 3px rgba(170, 178, 197, 0.2));
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  color: #000;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.48px;
+  margin-bottom: 10px;
+}
+
+.input {
+  border: none;
+  border-radius: 30px;
+  background: #f6f7fb;
+  width: 100%;
+  padding: 17px 5px 17px 20px;
+  margin-bottom: 30px;
+}
+
+.input:nth-child(4) {
+  margin-bottom: 40px;
+}
+
+.boxBtn{
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  padding: 12px 34px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+  text-transform: uppercase;
+  border: none;
+  line-height: 1;
+  width: 125px;
+  height: 44px;
+}
+
+.btnLogin {
+  background: #ff751d;
+  color: #fff;
+  filter: drop-shadow(1px 3px 5px rgba(255, 107, 8, 0.35));
+}
+
+.btnRegister {
+  background: #f5f6fb;
+  color: #52555f;
+  filter: drop-shadow(1px 3px 5px rgba(82, 85, 95, 0.15));
+}
+
+.back {
+  position: absolute;
+  top: calc(100% + 150px);
+  left: 0;
+
+  width: 200px;
+  height: 160px;
+  background-image: url("../../assets/many.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+

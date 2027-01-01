@@ -57,3 +57,46 @@ body{
   background-color: #F2F5FC;
 }
 
+.pageBackground {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 56px);
+  background-color: #fff;
+}
+
+.pageBackground::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: clamp(280px, 42vw, 540px);
+  background-color: #f5f6fb;
+  border-bottom-left-radius: 100px;
+  z-index: -1;
+  background-image: url("./assets/BackMain.svg");
+  background-repeat: repeat-x;
+}
+
+.pageBackgroundMain{
+      position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 56px);
+  background-color: #fff;
+    background-image: url("./assets/BackMain.svg");
+  background-repeat: repeat-x;
+  background-position: bottom;
+}
+
+.pageBackgroundMain::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: clamp(280px, 42vw, 540px);
+  background-color: #f5f6fb;
+  border-bottom-left-radius: 100px;
+  z-index: -1;
+
+}
