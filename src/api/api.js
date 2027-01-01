@@ -219,4 +219,43 @@ export const mockStatistics = {
       ],
     },
   ],
-};
+}
+
+
+
+import { doc, setDoc, getDoc, updateDoc } from "firebase/firestore";
+import { db } from "../firebase/firebase";
+
+export const createUserDocument = async (uid, email) => {
+    const userRef = doc(db, 'users', uid)
+    const userSnap = await getDoc(userRef)
+
+    if(!userSnap.exists()) {
+      await setDoc(userRef, {
+      email: email, 
+      initialBalance: 0, 
+    })
+    }
+    
+
+}
+
+export const getUserBalance = async (uid) => {
+  const userRef = doc(db, 'users', uid)
+  const userSnap = await getDoc(userRef)
+  
+  if(userSnap.exists()) {
+    return userSnap.data().initialBalance
+  } else {
+    return 0
+  }
+}
+
+export const updateUserBalance = async (uid, balance) => {
+  const userRef = doc(db, 'users', uid)
+  const userSnap = await getDoc(userRef)
+
+  if(userSnap.exists()) {
+    await updateDoc(userRef, {initialBalance: balance})
+  }
+}

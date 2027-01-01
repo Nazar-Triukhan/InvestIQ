@@ -1,6 +1,7 @@
 import { create } from "zustand";
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword , signOut, onAuthStateChanged} from "firebase/auth";
 import { auth } from "../../firebase/firebase";
+import { createUserDocument } from "../../api/api";
 
 export const useAuthStore = create((set) => ({
     uid: null, 
@@ -57,8 +58,10 @@ export const useAuthStore = create((set) => ({
           set({isLoading: false})
     }, 
     initAuth: () => {
-        return onAuthStateChanged(auth, (user) => {
-            if(user !== null) {
+        return onAuthStateChanged(auth, async (user) => {
+            try{
+                if(user !== null) {
+                await createUserDocument(user.uid, user.email)
                 set({
                     uid: user.uid, 
                     email: user.email
@@ -69,7 +72,12 @@ export const useAuthStore = create((set) => ({
                     email: ''
                 })
             }
-            set({ isInitializing: false })
+            } catch(error) {
+            set({error: error.message})
+            console.log(error)
+            }finally {
+                set({ isInitializing: false })
+            }
         })
     }
 }))
